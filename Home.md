@@ -14,3 +14,6 @@
 ## [[User Story]]
 
 * User Stories for ResourceInc
+
+## [[Wireframe and Frontend Routes]]
+* Visual layout of app and a list of frontend routes
