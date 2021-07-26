@@ -11,6 +11,6 @@
 
 * Data Base schema and a list of backend routes
 
-## [[User Stories]]
+## [[User Story]]
 
 * User Stories for ResourceInc
