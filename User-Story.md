@@ -54,20 +54,17 @@ As any user, I want to view a selected material/documentation's details so I can
   * title
   * subject
   * synopsis
-  * detailed content
-  * links to other resources
-  * citation
 
 ### My Material/Documentation:
-As a logged-in user I want to view material/documentation I have created as well as how many views I "visitors" it has so I can know how useful it was to others.
+As a logged-in user I want to view material/documentation I have created as well as how many "visitors" it has so I can know how useful it was to others.
 * view a selection of my material/documentation on my profile page
 * click an individual material/documentation taking me to its page 
 
 
 ## Update material/documentation 
-As a logged in user and owner of the material/documentation, I want to update the material/documentation's details so I change the content to correct any errors and update the contents accuracy.
+As a logged in user and owner of the material/documentation, I want to update the material/documentation's details so I can change the content to correct any errors and update the contents accuracy.
 * view an edit button on the material/documentation's page, if it belongs to me
-* click for material/documentation edit form 
+* click the update button to gain access to the material/documentation edit form 
 * click the delete button on material/documentation's page to erase the material/documentation
 
 
@@ -77,7 +74,6 @@ As any user, I want to view the comments that are linked to an individual materi
 As a logged in user, I want to create comments on other's material/documentation as well as my own.
 When on the `material/:id` page:
 * I can click on a comment button to create and place a comment under the material/documentation.
-
 * As the creator of a comment, I want to have the ability to:
  * edit my existing comment
  * delete my existing comment 
