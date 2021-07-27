@@ -77,15 +77,16 @@
 
 ## Material
 * GET /api/users/material
+* GET /api/material
 * POST /api/users/material/
 * PATCH /api/users/material/:id
 * Delete /api/users/material/:id
-* GET /api/material
 
 ## Comments
 * GET /api/users/material/comments
 * GET /api/users/material/comments/:id
 * POST /api/material/comments
+* DELETE /api/users/material/comments/:id
 * PATCH /api/users/material/comments/:id
 
 
