@@ -2,14 +2,14 @@
 
 ## Sign Up
 
-As an unregistered/unauthorized user, I want to sign up for the site via a sign up form so I can gain access to all site features.
-* enter my email, username, and password on sign up form.
+As an unregistered/unauthorized user, I want sign-in capabilities via a sign-in form to ResourcesInc, so I can gain access to all site features.
+* enter my email, full-name, username, and password on sign up form.
 * upon successful submission: login and redirect to home
 * upon unsuccessful submission: see errors and valid entries on a repopulated form.  
 
 
 ## Log in
-As a registered/unauthorized user, I want to log in to the site via a log in form so I can access my profile.
+As a registered/unauthorized user, I want log-in capabilities via a log in form to ResourcesInc, so I can access my profile.
 * enter my email, username, and password on log in form
 * upon successful submission: login and redirect to home      
 * upon successful submission: see error(s) and reset the log in form
