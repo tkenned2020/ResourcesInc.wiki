@@ -1,1 +1,8 @@
-this is the layout page
+# Home Page 
+
+GET /
+
+# Profile Page 
+
+GET /api/users/:id
+
