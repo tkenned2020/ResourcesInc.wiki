@@ -1,3 +1,5 @@
+![](https://dbdiagram.io/d/60ff3b6828da596eb54e4efb)
+
 # Auth 
 * GET /api/users/:id/session
 * POST /api/sessions
