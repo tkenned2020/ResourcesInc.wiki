@@ -17,7 +17,7 @@ As a registered/unauthorized user, I want log-in capabilities via a log in form 
 
 ## Demo User
 As an unregistered/unauthorized user, I want to click the demo button so I can access all of the site's features without making an account.
-* click a clearly defined demo login button to log in as a demo user and redirect to home
+* click a defined demo login button that'll redirect to home
 
 
 ## Log Out
@@ -26,103 +26,72 @@ As a logged in user, I want to log out via a log out button on the navigation ba
 
 ---
 
-# Projects
+# Material/Documentation
 
-## Create Projects
-As a logged in user, I want to post a new project so others can view my innovation and back me up.
-* enter project details: 
-  * goal
-  * name
-  * blurb
-  * story
-  * mediaShowCaseUrl
-  * campaign duration
-  * Category and/or subCategory ID
-* upon successful submission: publish project and redirect project/:id/edit page
+## Create Material/Documentation
+As a logged in user, I want to post a new material/documentation on a specific subject/topic so others can view my material and use it to their benefit.
+* enter material/documentation details: 
+  * title
+  * subject
+  * synopsis
+  * detailed content
+  * links to other resources
+  * citation
+* upon successful submission: publish material/documentation and redirect material/:id page
 * upon unsuccessful submission: see errors and valid entries on a repopulated form.  
 
 
-## Viewing Projects
-### Collection:
-As any user, I want to view a collection of projects so I can learn about potential project(s) of interest.
-* view a selection of projects on the homepage
-* click project(s) to take me to the project's page 
+## Viewing Material/Documentation
+### Subject:
+As any user, I want to view a collection of material/documentation that is grouped by specific subjects so I can learn about my area of interest.
+* view a group of material/documentation sectioned by subject on the homepage
+* click on the material/documentation that'll take me to the material/documentation's page
 
 
-### Individual:
-As any user, I want to view a selected project's details so I can determine its worthiness of backing.
+### Individual Material/Documentation:
+As any user, I want to view a selected material/documentation's details so I can gain a overview of what this material is covering.
 * Details include:
-  * project goal
-  * project name
-  * blurb
-  * story
-  * primary media 
-  * campaign duration
-  * Category or subCategory: if subCategory exist
+  * title
+  * subject
+  * synopsis
+  * detailed content
+  * links to other resources
+  * citation
 
-### My Projects:
-As a logged-in user I want to view projects I have created so I can keep track of their progress.
-* view a selection of my projects on my profile page
-* click a project to take me to its page 
-
-
-## Update Projects
-As a logged in user, I want to update the project's details so I can maintain consistency with my project(s) development.
-* view an edit button on a project's page if it belongs to me
-* click for project edit form 
-* click cancel button on project page to deactivate a project
+### My Material/Documentation:
+As a logged-in user I want to view material/documentation I have created as well as how many views I "visitors" it has so I can know how useful it was to others.
+* view a selection of my material/documentation on my profile page
+* click an individual material/documentation taking me to its page 
 
 
----
+## Update material/documentation 
+As a logged in user and owner of the material/documentation, I want to update the material/documentation's details so I change the content to correct any errors and update the contents accuracy.
+* view an edit button on the material/documentation's page, if it belongs to me
+* click for material/documentation edit form 
+* click the delete button on material/documentation's page to erase the material/documentation
 
-As a logged in user, I want to cancel my backing of a project so I can retract my support.
-* view a cancel button on a project's reward card if I've previously selected that reward
-* click the cancel button to retract my support 
 
+# Comments: 
+As any user, I want to view the comments that are linked to an individual material/documentation's page
 
-### Rewards for Backing 
-As a logged in user, I want to create rewards to incentivize the backing of my project.
-When I'm on the `projects/:id` page:
-* I can click a button to back a project so that I can support projects I believe in.
+As a logged in user, I want to create comments on other's material/documentation as well as my own.
+When on the `material/:id` page:
+* I can click on a comment button to create and place a comment under the material/documentation.
 
-As the creator of a project, I want to create project rewards so users can choose a reward when they back my project.
-* Reward details include: 
- * estimated delivery date
- * country to ship to selection
- * value of specific reward(s)
- * Quantity/If Limited
- * blurb
- * name
-* upon successful submission: publish reward card and redirect project/:id/edit page
-* upon unsuccessful submission: see errors and valid entries on a repopulated form.  
-
-As a creator of a project, I want to manage project rewards so I can accurately represent available incentives 
-* if reward has no associated backers: view an edit and delete button on the reward card 
-* if reward does have associated backers: view a cancel button 
-* click the cancel button to disable the reward button
-* click the delete button to delete the reward entirely
-* editable reward details include: 
- * estimated delivery date
- * country to ship to selection
- * value of specific reward(s)
- * Quantity/If Limited
- * blurb
- * name
-* upon successful submission: publish reward card and redirect project/:id/edit page
-* upon unsuccessful submission: see errors and valid entries on a repopulated form. 
-
----
+* As the creator of a comment, I want to have the ability to:
+ * edit my existing comment
+ * delete my existing comment 
 
 # Search
 
-As a user, I want to search for projects so I can find projects that fit my search criteria.
+As a user, I want to search for specific material/documentation so I can find material/documentation that fit my search criteria.
 * view a search bar at the top of the page that allows me to enter my search criteria
-* submit my search to view a page that displays projects that fit my search criteria
-* click an individual search result to view the project's page 
+* submit my search to view a page that displays material/documentation that fit my search criteria
+* click an individual search result to view the material/documentation's page 
 
 ---
 
-# Categories/Discover
-As a user, I want view and select from a list of project categories so I can find projects that match my interests.
-* click the "Discover" link in the navigation header so that I can view projects based on sections or categories.
-* click one of the featured sections in the navigation header so that I can view projects related to a specific section.
+# Explore 
+As a user, I want to be able to click on an Explore link/button so I can browse through different material/documentation that comes from different subjects 
+* click the "Explore" link in the navigation header so that I can have exposure to a list of material/documentation that's on varies topics/subjects.
+* click on the material/documentation that'll take me to the material/documentation's page 
